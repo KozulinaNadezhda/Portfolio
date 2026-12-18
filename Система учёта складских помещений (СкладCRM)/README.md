@@ -9,7 +9,6 @@ Fullstack B2B веб-платформа (с адаптивным интерфе�
 * 🌐 **[Живое демо (GitHub Pages)](https://kozulinanadezhda.github.io/sklad-crm/)** *(автономный демо-режим с быстрым входом под 3 ролями)*
 * 💻 **[Основной репозиторий с кодом](https://github.com/KozulinaNadezhda/sklad-crm)**
 * 📑 **[Полные спецификации проекта (`/specs`, 7 SDD-документов)](https://github.com/KozulinaNadezhda/sklad-crm/tree/main/specs)** — в т.ч. [модель данных и API-контракт](https://github.com/KozulinaNadezhda/sklad-crm/blob/main/specs/01-domain-data-and-api-contract.md) и [критерии приёмки (QA)](https://github.com/KozulinaNadezhda/sklad-crm/blob/main/specs/06-qa-and-acceptance-criteria.md)
-* 📋 **[Доска задач (GitHub Projects)](https://github.com/users/KozulinaNadezhda/projects/3/views/1)**
 * 📄 **[Технический документ: Проектирование интерфейсов, Frontend и Backend (PDF)](./%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82_%D0%A1%D0%BA%D0%BB%D0%B0%D0%B4CRM.pdf)**
 
 ---
